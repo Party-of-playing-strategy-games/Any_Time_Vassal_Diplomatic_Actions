@@ -1,0 +1,8 @@
+﻿l_english:
+ create_union_action_title:0 "Create Union"
+ create_union_action_desc:0 "Create Union (Under)"
+ create_union_action_tooltip:0 "Create Union (Under)"
+
+ create_vassal_action_title:0 "become a vassal"
+ create_vassal_action_desc:0 "become a vassal"
+ create_vassal_action_tooltip:0 "become a vassal"
