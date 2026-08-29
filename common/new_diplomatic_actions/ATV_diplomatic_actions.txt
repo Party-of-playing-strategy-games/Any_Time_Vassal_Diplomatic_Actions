@@ -73,3 +73,215 @@ create_vassal_action = {
 }
 
 # 植民地国家化
+create_colony_action = {
+    category = alliance           # Which diplomatic action list the action will appear in.
+    
+    #alert_index = <int>             # The alert to use for the action. Refer to static_actions for the indexes. Optional.
+    #alert_tooltip = <key>           # The localisation key to display in the alert tooltip. Optional.
+    
+    require_acceptance = yes   # Whether the action needs to be accepted by the target country for the accept effect to execute.
+    
+    # Determines when the action is visible
+    is_visible = {
+        ai = no
+    }
+    
+    # Determines when the action can be taken
+    is_allowed = {
+        # variable_arithmetic_trigger can be used here to use export_to_variable to extract and compare values such as ruler_age, etc
+        # NOT = {
+        #     OR = {
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_alaska } }
+        #             FROM = { capital_scope = { colonial_region = colonial_alaska } }
+        #         }
+
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_canada } }
+        #             FROM = { capital_scope = { colonial_region = colonial_canada } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_california } }
+        #             FROM = { capital_scope = { colonial_region = colonial_california } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_australia } }
+        #             FROM = { capital_scope = { colonial_region = colonial_australia } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_brazil } }
+        #             FROM = { capital_scope = { colonial_region = colonial_brazil } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_colombia } }
+        #             FROM = { capital_scope = { colonial_region = colonial_colombia } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_eastern_america } }
+        #             FROM = { capital_scope = { colonial_region = colonial_eastern_america } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_la_plata } }
+        #             FROM = { capital_scope = { colonial_region = colonial_la_plata } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_louisiana } }
+        #             FROM = { capital_scope = { colonial_region = colonial_louisiana } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_mexico } }
+        #             FROM = { capital_scope = { colonial_region = colonial_mexico } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_peru } }
+        #             FROM = { capital_scope = { colonial_region = colonial_peru } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_the_carribean } }
+        #             FROM = { capital_scope = { colonial_region = colonial_the_carribean } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_1 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_1 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_2 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_2 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_3 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_3 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_4 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_4 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_5 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_5 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_6 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_6 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_7 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_7 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_8 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_8 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_9 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_9 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_10 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_10 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_11 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_11 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_12 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_12 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_13 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_13 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_14 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_14 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_15 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_15 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_16 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_16 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_17 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_17 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_18 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_18 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_19 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_19 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_20 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_20 } }
+        #         }
+        #         AND = {
+        #             ROOT = { capital_scope = { colonial_region = colonial_placeholder_21 } }
+        #             FROM = { capital_scope = { colonial_region = colonial_placeholder_21 } }
+        #         }
+        #     }
+        # }
+        # ROOT = {
+        #     capital_scope = {
+        #         OR = {
+        #             colonial_region = colonial_alaska
+        #             colonial_region = colonial_canada
+        #             colonial_region = colonial_california
+        #             colonial_region = colonial_australia
+        #             colonial_region = colonial_brazil
+        #             colonial_region = colonial_colombia
+        #             colonial_region = colonial_eastern_america
+        #             colonial_region = colonial_la_plata
+        #             colonial_region = colonial_louisiana
+        #             colonial_region = colonial_mexico
+        #             colonial_region = colonial_peru
+        #             colonial_region = colonial_the_carribean
+        #             colonial_region = colonial_placeholder_1
+        #             colonial_region = colonial_placeholder_2
+        #             colonial_region = colonial_placeholder_3
+        #             colonial_region = colonial_placeholder_4
+        #             colonial_region = colonial_placeholder_5
+        #             colonial_region = colonial_placeholder_6
+        #             colonial_region = colonial_placeholder_7
+        #             colonial_region = colonial_placeholder_8
+        #             colonial_region = colonial_placeholder_9
+        #             colonial_region = colonial_placeholder_10
+        #             colonial_region = colonial_placeholder_11
+        #             colonial_region = colonial_placeholder_12
+        #             colonial_region = colonial_placeholder_13
+        #             colonial_region = colonial_placeholder_14
+        #             colonial_region = colonial_placeholder_15
+        #             colonial_region = colonial_placeholder_16
+        #             colonial_region = colonial_placeholder_17
+        #             colonial_region = colonial_placeholder_18
+        #             colonial_region = colonial_placeholder_19
+        #             colonial_region = colonial_placeholder_20
+        #             colonial_region = colonial_placeholder_21
+        #         }
+                
+        #     }
+        # }
+    }
+    
+    # Which effects to execute on acceptance
+    on_accept = {
+        FROM = {
+            create_subject = {
+                subject_type = colony
+                subject = ROOT
+            }
+        }
+    }
+    
+    # Which effects to execute on decline (if declinable). Optional.
+    
+    # Controls the AI's usage of the action
+    ai_will_do = {
+        has_country_flag = __AI_do_not_it__
+    }
+}
